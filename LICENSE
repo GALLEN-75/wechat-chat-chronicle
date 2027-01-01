@@ -1,21 +1,42 @@
-MIT License
+# 微信群聊编年史（WeChat Chat Chronicle）许可协议 v1.1
 
-Copyright (c) 2026 微信群聊编年史 contributors
+Copyright (c) 2026 GALLEN-75
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 0. 版本过渡说明
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+本技能 **v1.0 及更早版本以 MIT 许可发布**（可从 Git 历史获取）；**自本版本起改为本定制许可**。已依据 MIT 获取旧版本的权利不受影响；本许可仅约束本版本及之后的版本。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## 1. 免费许可（个人与非商业用途）
+
+个人学习、研究、教学、非营利组织内部使用、为自己管理的项目做复盘（个人自用）：**免费**，可复制、修改、分享，须保留本声明与署名。
+
+## 2. 商业许可（须取得授权）
+
+以下用途须取得作者的商业授权：
+
+- 将本技能或其衍生品用于向第三方提供收费服务（复盘报告代做、工程管理咨询、项目复盘陪跑等）；
+- 企业内部生产性 / 批量使用（咨询公司、代建单位、施工总包等多个项目或团队规模化使用）；
+- 二次分发、转售，或集成进对外销售的产品 / 服务 / 付费技能市场。
+
+商业授权与商业服务内容包括：企业复盘模板定制（管理信号规则库、报告抬头与格式白标）、私有部署（聊天记录不出内网）、批量项目复盘流水线、培训与陪跑。企业定制客户在服务期内自动获得授权。
+
+## 3. 合规边界与不授予的权利
+
+- 本技能只解析**用户已合法导出的聊天记录文件**，不破解、不解密微信数据库，不触碰微信客户端——此边界任何许可下均不得移除或规避；
+- 使用者须自行确保聊天记录的取得与使用合法，并对其隐私与保密负责；
+- 不得使用本项目名称、作者名义作背书或虚假宣传；
+- 不得删除、隐藏本许可声明与版权标识。
+
+## 4. 免责声明与责任限制
+
+本技能按「现状」提供，不构成任何明示或默示担保。**输出为辅助复盘参考，不构成法律意见、审计结论或纠纷处理依据。** 因使用本技能产生的任何直接或间接损失，作者不承担责任。
+
+## 5. 第三方组件
+
+- `scripts/` 下脚本仅使用 Python 标准库与 Pillow（MIT-CMU）；
+- 兼容的第三方导出工具（MemoTrace/WeChatMsg、wechat-memory-kit）遵循其各自许可。
+
+## 6. 商业授权联系
+
+GitHub Issue：<https://github.com/GALLEN-75/wechat-chat-chronicle/issues>
+微信：lixiao809433　邮箱：lixiao6684@126.com

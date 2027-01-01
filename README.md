@@ -92,4 +92,4 @@ npx skills add GALLEN-75/wechat-chat-chronicle
 
 ## License
 
-MIT
+个人学习研究与**为自家项目内部复盘免费**；复盘报告代做、咨询等经营性用途须取得授权——见 [LICENSE](LICENSE) 与 [COMMERCIAL.md](COMMERCIAL.md)。（v1.0 及更早版本以 MIT 发布）
